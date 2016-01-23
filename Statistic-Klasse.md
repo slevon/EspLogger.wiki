@@ -52,7 +52,7 @@
 			}
 			return str;
 		}
-   };
+     };
 
 
     int main(){
