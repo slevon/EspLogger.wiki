@@ -60,9 +60,9 @@ public:
     string toSVG(int height,int width, byte r =110, byte g =100, byte b =110, byte line =3){
         string str="";
         int stepSize = width/size +0.5;
-        
+        double max=getMax();
         for(int i = 1;i<size;i++){
-            str +=  "<line x1='"+to_string(height-data[i-1])+"' y1='"+to_string((i-1)*(stepSize))+"' x2='"+to_string(height-data[i])+"' y2='"+to_string((i-1)*(stepSize))+"' "
+            str +=  "<line y1='"+to_string(height-height*data[i-1]/max)+"' x1='"+to_string((i-1)*(stepSize))+"' y2='"+to_string(height-height*(data[i]/max))+"' x2='"+to_string((i)*(stepSize))+"' "
             + "style='stroke:rgb("+to_string(r)+","+to_string(g)+","+to_string(b)+");stroke-width:"+to_string(line)+"' stroke-linecap='round' />\n";
         }
         return str;
@@ -100,6 +100,13 @@ hourly.setData(42,6);
 hourly.setData(43,7);
 hourly.setData(44,8);
 hourly.setData(45,9);
+hourly.setData(10,10);
+hourly.setData(11,11);
+hourly.setData(12,12);
+hourly.setData(20,13);
+hourly.setData(10,14);
+hourly.setData(1,22);
+hourly.setData(0,23);
 
 std::cout<<hourly.getMean()<<"\n";
 std::cout<<hourly.getVariance()<<"\n";
@@ -111,6 +118,6 @@ Statistic<float,24> flaoter;
     cout<<hourly.toCsv(texts,4);
 
     cout<<"\n\n";
-    cout<<hourly.toSVG(210,500);
+    cout<<hourly.toSVG(208,498);
  }
 
