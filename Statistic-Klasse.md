@@ -1,5 +1,6 @@
 # Statistic Klasse
-`// Example program
+`
+// Example program
 #include <iostream>
 #include <string>
 #include <typeinfo>
