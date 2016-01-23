@@ -1,13 +1,13 @@
 # Statistic Klasse
 
-   // Example program
-   #include <iostream>
-   #include <string>
-   #include <typeinfo>
-   #include <math.h> 
+    // Example program
+    #include <iostream>
+    #include <string>
+    #include <typeinfo>
+    #include <math.h> 
 
-   template <typename T, int size>
-   class Statistic{
+    template <typename T, int size>
+    class Statistic{
 	private:
 		T data[size]={0};
 
@@ -55,7 +55,7 @@
    };
 
 
-   int main(){
+    int main(){
     
 	Statistic<double,10> hourly;
 	hourly.setData(36,0);
@@ -74,4 +74,4 @@
 	std::cout<<hourly.getStdDev()<<"\n";
 	Statistic<bool,24> booler;
 	Statistic<float,24> flaoter;
-   }
+     }
